@@ -1,0 +1,36 @@
+# Model weights
+*.safetensors
+*.gguf
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.sft
+*.onnx
+
+# ComfyUI runtime folders
+output/
+temp/
+input/
+
+# Local notes
+NEXT-STEPS.md
+*.log
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+
+# OS and editor files
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
